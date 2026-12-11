@@ -1,0 +1,100 @@
+ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Santa Marta,,casa,,3.0,2414000,3182000,4000000,225
+Santa Marta,,casa,,,2462000,3375000,4348000,1887
+Santa Marta,,casa,,2.0,1892000,2610000,4175000,71
+Santa Marta,Acodis,casa,,,2759000,4290000,6798000,60
+Santa Marta,Acodis,casa,3,,2758000,3467000,6591000,23
+Santa Marta,Acodis,casa,4 o más,,3421000,4696000,7055000,32
+Santa Marta,Aeromar,casa,,,1966000,3500000,6329000,9
+Santa Marta,Aeromar,casa,4 o más,,1966000,3833000,7504000,8
+Santa Marta,,casa,,4.0,2662000,3341000,4191000,258
+Santa Marta,,casa,,1.0,2317000,4167000,5397000,15
+Santa Marta,Alcázares,casa,,,2444000,2984000,3619000,19
+Santa Marta,Alcázares,casa,4 o más,,2388000,2980000,3366000,15
+Santa Marta,Almendros,casa,,,1996000,2143000,3328000,11
+Santa Marta,,casa,,6.0,3133000,4153000,5377000,256
+Santa Marta,Andrea Carolina,casa,,,2442000,2547000,3123000,16
+Santa Marta,Andrea Carolina,casa,3,,2464000,2528000,2805000,10
+Santa Marta,,casa,,5.0,2917000,3974000,4615000,133
+Santa Marta,Avenida del Libertador,casa,,,2410000,3004000,4418000,10
+Santa Marta,Bavaria,casa,,,2473000,3383000,4106000,103
+Santa Marta,Bavaria,casa,3,,2450000,3429000,4089000,60
+Santa Marta,Bavaria,casa,4 o más,,2488000,3387000,4048000,38
+Santa Marta,Bello Horizonte,casa,,,3800000,4762000,6364000,45
+Santa Marta,Bello Horizonte,casa,3,,3719000,4481000,6034000,22
+Santa Marta,Bello Horizonte,casa,4 o más,,3758000,4762000,5556000,19
+Santa Marta,Bello Sol,casa,,,3554000,4153000,4712000,16
+Santa Marta,Bello Sol,casa,3,,3471000,4113000,4773000,11
+Santa Marta,Bonda,casa,,,2297000,2878000,3375000,14
+Santa Marta,Bonda,casa,4 o más,,2353000,2896000,3508000,8
+Santa Marta,Centro,casa,,,2887000,4113000,5038000,75
+Santa Marta,Centro,casa,3,,3295000,3704000,5605000,13
+Santa Marta,Centro,casa,4 o más,,2975000,4209000,5000000,52
+Santa Marta,Centro Centro,casa,,,2240000,3566000,5096000,28
+Santa Marta,Centro Centro,casa,4 o más,,2262000,3901000,4951000,18
+Santa Marta,Centro Centro,casa,3,,2732000,3566000,5440000,8
+Santa Marta,Centro Historico,casa,,,2904000,3941000,5455000,76
+Santa Marta,Centro Historico,casa,4 o más,,2904000,3886000,5066000,52
+Santa Marta,Centro Historico,casa,3,,3656000,5048000,6019000,14
+Santa Marta,Ciudadela 29 de Julio,casa,,,2600000,2683000,3415000,9
+Santa Marta,Don Jaca,casa,,,4320000,6154000,7576000,9
+Santa Marta,Don Jaca,casa,4 o más,,4830000,6442000,7727000,8
+Santa Marta,El Jardin,casa,,,2273000,2579000,3402000,38
+Santa Marta,El Jardin,casa,3,,2271000,2875000,3393000,8
+Santa Marta,El Jardin,casa,4 o más,,2237000,2533000,3195000,28
+Santa Marta,El Prado,casa,,,3134000,3495000,4082000,20
+Santa Marta,El Prado,casa,3,,3214000,3583000,4082000,9
+Santa Marta,El Prado,casa,4 o más,,3002000,3407000,3970000,11
+Santa Marta,El Rodadero,casa,,,2655000,3926000,4264000,10
+Santa Marta,Gaira,casa,,,2616000,3252000,3768000,30
+Santa Marta,Gaira,casa,3,,2566000,3441000,3867000,11
+Santa Marta,Gaira,casa,4 o más,,2615000,3430000,3774000,17
+Santa Marta,Galicia,casa,,,2857000,3500000,3780000,21
+Santa Marta,Galicia,casa,3,,2857000,3667000,3909000,17
+Santa Marta,Jardin,casa,,,2221000,2692000,3595000,88
+Santa Marta,Jardin,casa,4 o más,,2204000,2490000,3436000,52
+Santa Marta,Jardin,casa,3,,2276000,2870000,3603000,32
+Santa Marta,La Esperanza,casa,,,2584000,2855000,4347000,16
+Santa Marta,La Esperanza,casa,4 o más,,2480000,2855000,4347000,12
+Santa Marta,La Paz,casa,,,2317000,2778000,3838000,21
+Santa Marta,La Paz,casa,4 o más,,2775000,3809000,4029000,12
+Santa Marta,Libertador,casa,,,2500000,2861000,4046000,12
+Santa Marta,Los Alcazares,casa,,,2389000,2764000,3056000,21
+Santa Marta,Los Alcazares,casa,4 o más,,2371000,2667000,2909000,17
+Santa Marta,Los Cardonales,casa,,,3514000,4216000,4647000,8
+Santa Marta,Mamatoco,casa,,,2223000,2753000,3803000,14
+Santa Marta,Olivo,casa,,,2041000,2565000,2942000,10
+Santa Marta,Olivo,casa,3,,1894000,2466000,3133000,8
+Santa Marta,Pescaito,casa,,,1417000,1952000,3891000,10
+Santa Marta,Playa Salguero,casa,,,4278000,4511000,6007000,9
+Santa Marta,Porvenir,casa,,,2910000,3343000,4286000,8
+Santa Marta,Postobon,casa,,,2419000,2509000,3119000,10
+Santa Marta,Pozos Colorados,casa,,,4219000,5091000,7222000,41
+Santa Marta,Pozos Colorados,casa,2,,4023000,4297000,4661000,8
+Santa Marta,Pozos Colorados,casa,3,,4800000,5155000,7670000,19
+Santa Marta,Pozos Colorados,casa,4 o más,,4185000,5470000,7222000,13
+Santa Marta,Puerto Mosquito,casa,,,1899000,2500000,2893000,15
+Santa Marta,Riascos,casa,,,2365000,3009000,3922000,32
+Santa Marta,Riascos,casa,3,,2364000,3009000,4051000,14
+Santa Marta,Riascos,casa,4 o más,,2375000,2582000,3488000,17
+Santa Marta,Rodadero,casa,,,3280000,3981000,4655000,95
+Santa Marta,Rodadero,casa,3,,3291000,3982000,4423000,49
+Santa Marta,Rodadero,casa,4 o más,,2943000,3803000,5263000,41
+Santa Marta,Rodadero Reservado,casa,,,3820000,4212000,4603000,32
+Santa Marta,Rodadero Reservado,casa,3,,4051000,4264000,4663000,26
+Santa Marta,Rodadero Sur,casa,,,2937000,3643000,4526000,46
+Santa Marta,Rodadero Sur,casa,3,,3323000,4085000,4627000,23
+Santa Marta,Rodadero Sur,casa,4 o más,,2597000,3430000,4188000,21
+Santa Marta,Rodadero Tradicional,casa,,,2928000,3721000,4436000,143
+Santa Marta,Rodadero Tradicional,casa,2,,3099000,4297000,4587000,14
+Santa Marta,Rodadero Tradicional,casa,3,,3200000,3774000,4331000,63
+Santa Marta,Rodadero Tradicional,casa,4 o más,,2551000,3478000,4459000,65
+Santa Marta,San Francisco,casa,,,1845000,2245000,2851000,16
+Santa Marta,San Francisco,casa,4 o más,,1717000,2459000,2785000,11
+Santa Marta,Santa Catalina,casa,,,2333000,3209000,3556000,13
+Santa Marta,Santa Marta,casa,,,1406000,2187000,3321000,10
+Santa Marta,Santa Martha,casa,,,2568000,3286000,4598000,9
+Santa Marta,Taganga,casa,,,1204000,1750000,2692000,19
+Santa Marta,Taganga,casa,4 o más,,1608000,2427000,3229000,10
+Santa Marta,Vista Hermosa,casa,,,2722000,3730000,4368000,20
+Santa Marta,Vista Hermosa,casa,4 o más,,2986000,3814000,4105000,10
